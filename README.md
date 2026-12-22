@@ -20,3 +20,11 @@ The default preview accepts fictional details and never stores credentials. Use 
 ## Architecture and tests
 
 `Sources/AccountCore` contains value validation, the account service and injected HTTP transport. `App` holds the iOS-only SwiftUI shell. Swift Package Manager runs the portable tests independently of Xcode. To exercise the optional registration round trip, run `SURVEY_API=http://127.0.0.1:5050/api swift test` against a disposable local server. The test creates a temporary account.
+
+<!-- fluxo -->
+## Exemplo de execução
+
+O teste de integração cria uma conta e faz login na API de enquetes com MongoDB temporário. A captura mostra os cinco testes do pacote Swift, incluindo a comunicação HTTP. A interface SwiftUI requer Xcode e ficou fora da execução em Linux.
+
+![Testes de cadastro, sessão e integração HTTP](docs/fluxo/1.png)
+<!-- /fluxo -->
